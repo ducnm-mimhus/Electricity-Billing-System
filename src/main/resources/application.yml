@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: spring-training
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/electricity_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: minhduc
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  data:
+    mongodb:
+      uri: mongodb+srv://minhduc:12345678%40@logs.8zzvofd.mongodb.net/electricity_billing?appName=logs
