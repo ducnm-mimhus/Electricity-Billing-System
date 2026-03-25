@@ -33,8 +33,8 @@ public class User {
     @Column(nullable = false)
     private UserRole role;
 
-    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    private List<Invoice> invoices;
+    @OneToOne(mappedBy = "user", cascade = CascadeType.ALL)
+    private Invoice invoice;
 
     @CreationTimestamp
     @Column(updatable = false)
