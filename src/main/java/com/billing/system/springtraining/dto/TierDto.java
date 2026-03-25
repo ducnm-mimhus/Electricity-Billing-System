@@ -1,0 +1,16 @@
+package com.billing.system.springtraining.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class TierDto {
+    private Integer tier;
+    private Integer startRange;
+    private Integer endRange;
+    private Double preTierCost;
+    private Double currentPrice;
+}

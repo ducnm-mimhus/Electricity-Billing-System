@@ -1,5 +1,6 @@
 package com.billing.system.springtraining.dto;
 
+import com.billing.system.springtraining.entity.UserRole;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -11,5 +12,5 @@ public class RegisterUserDto {
     private String userName;
     private String password;
     private String fullName;
-    private String role = "USER";
+    private UserRole role = UserRole.USER;
 }
