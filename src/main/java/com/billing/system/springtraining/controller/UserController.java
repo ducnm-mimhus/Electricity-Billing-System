@@ -2,11 +2,15 @@ package com.billing.system.springtraining.controller;
 
 import com.billing.system.springtraining.dto.ApiResponseDto;
 import com.billing.system.springtraining.dto.RegisterUserDto;
+import com.billing.system.springtraining.dto.PaymentLogDto;
 import com.billing.system.springtraining.dto.UserDto;
+import com.billing.system.springtraining.service.InvoiceService;
 import com.billing.system.springtraining.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 
 @RestController
@@ -14,6 +18,7 @@ import org.springframework.web.bind.annotation.*;
 @RequiredArgsConstructor
 public class UserController {
     private final UserService userService;
+    private final InvoiceService invoiceService;
 
     @GetMapping("/{id}")
     public ResponseEntity<ApiResponseDto<UserDto>> getCurrent(@PathVariable Long id) {
@@ -37,5 +42,15 @@ public class UserController {
     public ResponseEntity<ApiResponseDto<String>> update(@PathVariable Long id, @RequestBody RegisterUserDto registerUserDto) {
         userService.updateUser(id, registerUserDto);
         return ResponseEntity.ok(new ApiResponseDto<>(200, "Update Successfully", null));
+    }
+
+    @GetMapping("/invoice/history/{id}")
+    public ResponseEntity<ApiResponseDto<List<PaymentLogDto>>> getInvoiceHistory(@PathVariable Long id) {
+        List<PaymentLogDto> invoiceHistory = invoiceService.getInvoiceHistoryByUserId(id);
+        return ResponseEntity.ok(new ApiResponseDto<>(
+                200,
+                "All invoice history!",
+                invoiceHistory
+        ));
     }
 }

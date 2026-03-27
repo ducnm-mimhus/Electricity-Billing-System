@@ -40,11 +40,4 @@ public class Tier {
     @Column(nullable = false)
     @Positive(message = "Price must be a positive!")
     private Double currentPrice;
-
-    @CreationTimestamp
-    @Column(updatable = false)
-    private LocalDateTime createdAt;
-
-    @UpdateTimestamp
-    private LocalDateTime updatedAt;
 }

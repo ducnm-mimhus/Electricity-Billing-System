@@ -27,7 +27,7 @@ public class InvoiceController {
 
     @GetMapping("/{id}")
     public ResponseEntity<ApiResponseDto<InvoiceDto>> get(@PathVariable Long id) {
-        InvoiceDto invoiceDto = invoiceService.getInvoice(id);
+        InvoiceDto invoiceDto = invoiceService.getCurrentInvoiceByUserId(id);
         return ResponseEntity.ok(new ApiResponseDto<>(
                 200,
                 "Successfully",
@@ -37,7 +37,7 @@ public class InvoiceController {
 
     @PutMapping("/status/{id}")
     public ResponseEntity<ApiResponseDto<InvoiceDto>> updateStatus(@PathVariable Long id) {
-        InvoiceDto invoiceDto = invoiceService.updateInvoiceStatus(id);
+        InvoiceDto invoiceDto = invoiceService.updateInvoiceStatusByUserId(id);
         return ResponseEntity.ok(new ApiResponseDto<>(
                 204,
                 "Invoice status updated to PAID!",

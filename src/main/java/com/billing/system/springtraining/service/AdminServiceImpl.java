@@ -14,13 +14,16 @@ public class AdminServiceImpl implements AdminService{
     private final UserRepository userRepository;
     @Override
     public List<UserDto> getAllUser() {
-        return userRepository.findAll().stream().map(user -> new UserDto(user.getFullName(), user.getRole())).toList();
+        return userRepository.findAll().stream().map(
+                user -> new UserDto(user.getFullName(), user.getRole())
+        ).toList();
     }
 
     @Override
     public List<UserDto> searchUserByFullName(String keyword) {
         System.out.println("(Service) Keyword: " + keyword);
         return userRepository.findByFullNameContainingIgnoreCase(keyword)
-                .stream().map(user -> new UserDto(user.getFullName(), user.getRole())).toList();
+                .stream().map(user -> new UserDto(user.getFullName(), user.getRole()))
+                .toList();
     }
 }

@@ -2,11 +2,14 @@ package com.billing.system.springtraining.dto;
 
 import com.billing.system.springtraining.entity.InvoiceStatus;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Data
-@NoArgsConstructor@AllArgsConstructor
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class InvoiceDto {
     private String userFullName;
     private Double oldIndex;

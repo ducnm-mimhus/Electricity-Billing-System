@@ -2,6 +2,7 @@ package com.billing.system.springtraining.controller;
 
 import com.billing.system.springtraining.dto.ApiResponseDto;
 import com.billing.system.springtraining.dto.TierDto;
+import com.billing.system.springtraining.dto.TierLogDto;
 import com.billing.system.springtraining.service.TierService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -32,6 +33,16 @@ public class TierController {
                 204,
                 "Updated all tiers!",
                 null
+        ));
+    }
+
+    @GetMapping("/tiers/history")
+    public ResponseEntity<ApiResponseDto<List<TierLogDto>>> getAllTierLog() {
+        List<TierLogDto> tierLogs = tierService.getAllTierLog();
+        return ResponseEntity.ok(new ApiResponseDto<>(
+                200,
+                "Get all history tiers successfully",
+                tierLogs
         ));
     }
 }

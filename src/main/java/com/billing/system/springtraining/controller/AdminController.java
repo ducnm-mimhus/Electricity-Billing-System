@@ -16,14 +16,13 @@ public class AdminController {
     private final AdminService adminService;
 
     @GetMapping("/users")
-    public ResponseEntity<ApiResponseDto<List<UserDto>>> getAll() {
+    public ResponseEntity<ApiResponseDto<List<UserDto>>> getAllUser() {
         List<UserDto> users = adminService.getAllUser();
         return ResponseEntity.ok(new ApiResponseDto<>(200, "Successfully", users));
     }
 
     @GetMapping("/search")
     public ResponseEntity<ApiResponseDto<List<UserDto>>> search(@RequestParam("keyword") String keyword) {
-        System.out.println("(Controller) Keyword: " + keyword);
         List<UserDto> result = adminService.searchUserByFullName(keyword);
         return ResponseEntity.ok(new ApiResponseDto<>(200, "Successfully", result));
     }
