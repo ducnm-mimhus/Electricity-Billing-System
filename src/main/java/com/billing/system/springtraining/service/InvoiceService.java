@@ -1,7 +1,7 @@
 package com.billing.system.springtraining.service;
 
-import com.billing.system.springtraining.dto.InvoiceDto;
-import com.billing.system.springtraining.dto.PaymentLogDto;
+import com.billing.system.springtraining.dto.response.InvoiceDto;
+import com.billing.system.springtraining.dto.response.PaymentLogDto;
 
 import java.util.List;
 

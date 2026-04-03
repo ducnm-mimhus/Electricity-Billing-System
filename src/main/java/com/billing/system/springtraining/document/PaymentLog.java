@@ -1,6 +1,7 @@
 package com.billing.system.springtraining.document;
 
-import com.billing.system.springtraining.dto.TierDto;
+import com.billing.system.springtraining.dto.response.TierDto;
+import com.billing.system.springtraining.enums.PaymentStatus;
 import lombok.*;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.index.CompoundIndex;

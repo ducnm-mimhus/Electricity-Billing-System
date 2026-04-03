@@ -1,7 +1,7 @@
 package com.billing.system.springtraining.repository;
 
 import com.billing.system.springtraining.document.TierLog;
-import com.billing.system.springtraining.document.TierLogStatus;
+import com.billing.system.springtraining.enums.TierLogStatus;
 import org.springframework.data.mongodb.repository.MongoRepository;
 
 import java.util.Optional;

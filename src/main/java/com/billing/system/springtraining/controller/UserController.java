@@ -1,9 +1,9 @@
 package com.billing.system.springtraining.controller;
 
-import com.billing.system.springtraining.dto.ApiResponseDto;
-import com.billing.system.springtraining.dto.RegisterUserDto;
-import com.billing.system.springtraining.dto.PaymentLogDto;
-import com.billing.system.springtraining.dto.UserDto;
+import com.billing.system.springtraining.dto.response.ApiResponseDto;
+import com.billing.system.springtraining.dto.request.RegisterRequestDto;
+import com.billing.system.springtraining.dto.response.PaymentLogDto;
+import com.billing.system.springtraining.dto.response.UserDto;
 import com.billing.system.springtraining.service.InvoiceService;
 import com.billing.system.springtraining.service.UserService;
 import lombok.RequiredArgsConstructor;
@@ -27,8 +27,8 @@ public class UserController {
     }
 
     @PostMapping("/register")
-    public ResponseEntity<ApiResponseDto<String>> register(@RequestBody RegisterUserDto registerUserDto) {
-        userService.registerUser(registerUserDto);
+    public ResponseEntity<ApiResponseDto<String>> register(@RequestBody RegisterRequestDto registerRequestDto) {
+        userService.registerUser(registerRequestDto);
         return ResponseEntity.ok(new ApiResponseDto<>(201, "Register Successfully", null));
     }
 
@@ -39,8 +39,8 @@ public class UserController {
     }
 
     @PutMapping("/{id}")
-    public ResponseEntity<ApiResponseDto<String>> update(@PathVariable Long id, @RequestBody RegisterUserDto registerUserDto) {
-        userService.updateUser(id, registerUserDto);
+    public ResponseEntity<ApiResponseDto<String>> update(@PathVariable Long id, @RequestBody RegisterRequestDto registerRequestDto) {
+        userService.updateUser(id, registerRequestDto);
         return ResponseEntity.ok(new ApiResponseDto<>(200, "Update Successfully", null));
     }
 

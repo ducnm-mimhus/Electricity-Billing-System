@@ -1,9 +1,9 @@
 package com.billing.system.springtraining.service;
 
 import com.billing.system.springtraining.document.TierLog;
-import com.billing.system.springtraining.document.TierLogStatus;
-import com.billing.system.springtraining.dto.TierDto;
-import com.billing.system.springtraining.dto.TierLogDto;
+import com.billing.system.springtraining.enums.TierLogStatus;
+import com.billing.system.springtraining.dto.response.TierDto;
+import com.billing.system.springtraining.dto.response.TierLogDto;
 import com.billing.system.springtraining.entity.Tier;
 import com.billing.system.springtraining.repository.TierLogRepository;
 import com.billing.system.springtraining.repository.TierRepository;

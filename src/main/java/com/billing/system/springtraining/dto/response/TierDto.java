@@ -1,4 +1,4 @@
-package com.billing.system.springtraining.dto;
+package com.billing.system.springtraining.dto.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

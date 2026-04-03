@@ -1,5 +1,6 @@
 package com.billing.system.springtraining.entity;
 
+import com.billing.system.springtraining.enums.InvoiceStatus;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.PositiveOrZero;

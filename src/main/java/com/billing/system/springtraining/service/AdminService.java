@@ -1,6 +1,6 @@
 package com.billing.system.springtraining.service;
 
-import com.billing.system.springtraining.dto.UserDto;
+import com.billing.system.springtraining.dto.response.UserDto;
 
 import java.util.List;
 

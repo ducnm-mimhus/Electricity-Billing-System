@@ -1,8 +1,8 @@
 package com.billing.system.springtraining.controller;
 
-import com.billing.system.springtraining.dto.ApiResponseDto;
-import com.billing.system.springtraining.dto.TierDto;
-import com.billing.system.springtraining.dto.TierLogDto;
+import com.billing.system.springtraining.dto.response.ApiResponseDto;
+import com.billing.system.springtraining.dto.response.TierDto;
+import com.billing.system.springtraining.dto.response.TierLogDto;
 import com.billing.system.springtraining.service.TierService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

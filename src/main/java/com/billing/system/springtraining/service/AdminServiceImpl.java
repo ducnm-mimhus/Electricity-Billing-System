@@ -1,6 +1,7 @@
 package com.billing.system.springtraining.service;
 
-import com.billing.system.springtraining.dto.UserDto;
+import com.billing.system.springtraining.dto.response.UserDto;
+import com.billing.system.springtraining.mapper.UserDtoMapper;
 import com.billing.system.springtraining.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -12,10 +13,12 @@ import java.util.List;
 public class AdminServiceImpl implements AdminService{
 
     private final UserRepository userRepository;
+    private final UserDtoMapper userDtoMapper;
+
     @Override
     public List<UserDto> getAllUser() {
         return userRepository.findAll().stream().map(
-                user -> new UserDto(user.getFullName(), user.getRole())
+                userDtoMapper::mapUserToDto
         ).toList();
     }
 
@@ -23,7 +26,7 @@ public class AdminServiceImpl implements AdminService{
     public List<UserDto> searchUserByFullName(String keyword) {
         System.out.println("(Service) Keyword: " + keyword);
         return userRepository.findByFullNameContainingIgnoreCase(keyword)
-                .stream().map(user -> new UserDto(user.getFullName(), user.getRole()))
+                .stream().map(userDtoMapper::mapUserToDto)
                 .toList();
     }
 }

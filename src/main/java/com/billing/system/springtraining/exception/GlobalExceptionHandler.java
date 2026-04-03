@@ -1,6 +1,6 @@
 package com.billing.system.springtraining.exception;
 
-import com.billing.system.springtraining.dto.ApiResponseDto;
+import com.billing.system.springtraining.dto.response.ApiResponseDto;
 import jakarta.validation.ValidationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

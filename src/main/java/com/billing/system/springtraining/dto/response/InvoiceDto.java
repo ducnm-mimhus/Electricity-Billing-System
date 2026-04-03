@@ -1,6 +1,6 @@
-package com.billing.system.springtraining.dto;
+package com.billing.system.springtraining.dto.response;
 
-import com.billing.system.springtraining.entity.InvoiceStatus;
+import com.billing.system.springtraining.enums.InvoiceStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

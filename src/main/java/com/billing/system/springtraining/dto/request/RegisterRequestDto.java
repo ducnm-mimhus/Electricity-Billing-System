@@ -1,6 +1,6 @@
-package com.billing.system.springtraining.dto;
+package com.billing.system.springtraining.dto.request;
 
-import com.billing.system.springtraining.entity.UserRole;
+import com.billing.system.springtraining.enums.UserRole;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class RegisterUserDto {
+public class RegisterRequestDto {
     private String userName;
     private String password;
     private String fullName;

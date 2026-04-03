@@ -1,11 +1,11 @@
 package com.billing.system.springtraining.service;
 
-import com.billing.system.springtraining.document.PaymentStatus;
+import com.billing.system.springtraining.enums.PaymentStatus;
 import com.billing.system.springtraining.document.PaymentLog;
-import com.billing.system.springtraining.dto.InvoiceDto;
-import com.billing.system.springtraining.dto.PaymentLogDto;
+import com.billing.system.springtraining.dto.response.InvoiceDto;
+import com.billing.system.springtraining.dto.response.PaymentLogDto;
 import com.billing.system.springtraining.entity.Invoice;
-import com.billing.system.springtraining.entity.InvoiceStatus;
+import com.billing.system.springtraining.enums.InvoiceStatus;
 import com.billing.system.springtraining.entity.Tier;
 import com.billing.system.springtraining.repository.InvoiceRepository;
 import com.billing.system.springtraining.repository.TierRepository;
